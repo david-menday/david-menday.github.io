@@ -10,7 +10,7 @@ source "https://rubygems.org"
 
 # Use the github-pages gem to match the exact build environment used by GitHub Pages.
 # To upgrade, run `bundle update github-pages`.
-gem "github-pages", "~> 232", group: :jekyll_plugins
+gem "github-pages", "~> 233", group: :jekyll_plugins
 
 # If you have any plugins, put them here!
 group :jekyll_plugins do
